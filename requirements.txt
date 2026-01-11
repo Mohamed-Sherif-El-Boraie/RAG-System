@@ -1,0 +1,26 @@
+# Core Framework
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-huggingface>=0.0.1
+langchain-ollama>=0.0.1
+langchain-core>=1.2.6
+
+# Vector Store & Retrieval
+faiss-cpu>=1.7.4
+rank-bm25>=0.2.2
+
+# Embeddings & Reranking
+sentence-transformers>=2.2.2
+
+# Document Processing
+pypdf>=3.15.0
+
+# API & Web Interface
+fastapi>=0.109.0
+uvicorn>=0.27.0
+streamlit>=1.30.0
+requests>=2.31.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
